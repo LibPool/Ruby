@@ -1,0 +1,35 @@
+# fast-priority
+
+**Tag**: web, networking
+
+## 简介
+
+Fast::Priority implements RFC 9218 Extensible Priorities — the
+Priority HTTP header field as an RFC 9651 Dictionary consumer with
+the recipient semantics (urgency, incremental, unknown-parameter
+passthrough), plus the HTTP/2 and HTTP/3 PRIORITY_UPDATE frame
+payload codecs. Built on fast-sfv, frozen value objects, strict
+emit, one runtime dependency.
+
+## 官网
+
+- 主页: https://github.com/jetpks/fast-http-fields
+- 文档: https://github.com/jetpks/fast-http-fields/tree/main/gems/priority/docs
+- 更新日志: https://github.com/jetpks/fast-http-fields/blob/main/gems/priority/CHANGELOG.md
+- RubyGems: https://rubygems.org/gems/fast-priority
+
+## 历史版本号
+
+- 0.1.2 (2026-11-27)
+- 0.1.1 (2026-11-27)
+- 0.1.0 (2026-11-26)
+
+## 获取地址
+
+- RubyGems: https://rubygems.org/gems/fast-priority
+- gem 安装: `gem install fast-priority`
+- Bundler: `gem "fast-priority"`
+- 最新版本: 0.1.2
+- 最新版归档: https://rubygems.org/downloads/fast-priority-0.1.2.gem
+- 版本锁定: `gem "fast-priority", "~> 0.1.2"`
+- 中央仓库: https://rubygems.org/

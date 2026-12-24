@@ -1,0 +1,41 @@
+# boto-rb-web
+
+**Tag**: web, template
+
+## 简介
+
+Stateful views and components for Boto: server-rendered pages that react in the browser.
+
+## 官网
+
+- 主页: https://github.com/EvoTechBuilder/boto-rb
+- 更新日志: https://github.com/EvoTechBuilder/boto-rb/blob/main/CHANGELOG.md
+- RubyGems: https://rubygems.org/gems/boto-rb-web
+
+## 历史版本号
+
+- 3.1.0 (2026-12-21)
+- 3.0.1 (2026-12-19)
+- 2.6.0 (2026-12-11)
+- 2.5.0 (2026-12-11)
+- 2.4.0 (2026-12-11)
+- 2.3.1 (2026-12-11)
+- 2.3.0 (2026-12-10)
+- 2.2.0 (2026-12-10)
+- 2.1.0 (2026-12-09)
+- 2.0.0 (2026-12-09)
+- 1.0.0 (2026-12-09)
+- 0.36.0 (2026-12-06)
+- 0.35.0 (2026-12-05)
+- 0.34.1 (2026-12-05)
+- 0.34.0 (2026-12-05)
+
+## 获取地址
+
+- RubyGems: https://rubygems.org/gems/boto-rb-web
+- gem 安装: `gem install boto-rb-web`
+- Bundler: `gem "boto-rb-web"`
+- 最新版本: 3.1.0
+- 最新版归档: https://rubygems.org/downloads/boto-rb-web-3.1.0.gem
+- 版本锁定: `gem "boto-rb-web", "~> 3.1.0"`
+- 中央仓库: https://rubygems.org/
